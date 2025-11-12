@@ -1,0 +1,12 @@
+/* eslint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-800;
+}
+
+.app-gradient {
+  @apply bg-gradient-to-br from-blue-600 via-indigo-600 to-blue-400;
+}
